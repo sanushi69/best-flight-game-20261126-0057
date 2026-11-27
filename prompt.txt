@@ -1,0 +1,1 @@
+Build entry 1 for the make.fun bounty 'Make the best flight game' (slug best-flight-game-20261126-0057): a complete, original flight game that plays in a desktop browser, keyboard and mouse, cockpit or chase view over recognisable terrain, aircraft in frame with instruments lit, a runway or target ring ahead, and altitude, speed and heading on the HUD.
